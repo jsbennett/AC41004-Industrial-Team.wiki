@@ -1,8 +1,8 @@
 To get the field data from the database:
 - Go to http://localhost:3000/getField
 - The keys of the JSON are:
-"farmFieldID":1,
-"farmID":1,
+"farmFieldID":1
+"farmID":1
 "locationLong":56.4982,
 "locationLat":-3.07448,
 "cropName":"Potatoes",
