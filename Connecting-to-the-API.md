@@ -1,6 +1,6 @@
-To get the field data from the database:
+### To get the field data from the database:
 - Go to http://localhost:3000/getField
-- You will get a JSON in the format of: 
+- You will get a JSON in the format of:<br/> 
 {  
    "fields":[  
       {  
