@@ -2,7 +2,7 @@
 - Go to http://localhost:3000/getField
 - You will get a JSON in the format of:<br/> 
 {<br/>
-   +"fields":[<br/>
+   "fields":[<br/>
       {<br/> 
          "farmFieldID":1,<br/>
          "farmID":1,<br/>
