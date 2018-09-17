@@ -1,10 +1,9 @@
 To get the field data from the database:
 - Go to http://localhost:3000/getField
-- You will get a JSON in the format of: 
-Formatted JSON Data
-{  
-   "fields":[  
-      {  
+- You will get a JSON in the format of:  
+> {  
+  >  "fields":[  
+     >  {  
          "farmFieldID":1,
          "farmID":1,
          "locationLong":56.4982,
