@@ -1,7 +1,6 @@
 ### To get the the markers form the API:
 - Go to http://localhost:3000/api/getMarkers
 - You will get a JSON in the format of:<br/> 
-{<br/>
    {<br/>
   "markers": [<br/>
     {<br/>
