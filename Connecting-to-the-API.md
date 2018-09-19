@@ -26,7 +26,7 @@
 
 ### To get a field information to display in a POI
 - go to http://localhost:3000/api/getField/fieldId replacing fieldId with an ID of a field
-- You get a JSON returned in the format: 
+- You get a JSON returned in the format: <br/>
 {  <br/>
    "field":{  <br/>
       "farmFieldID":1,<br/>
